@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>stowbrowser</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 17 Dec 2026 11:57:21 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lass-machen/stowbrowser-releases/releases/download/v0.1.0-alpha.5/stowbrowser-0.1.0-alpha.5-arm64.dmg" length="227079517" type="application/octet-stream" sparkle:edSignature="GyVkynTA2XPRt/yrYaz806dRVQmP+zDl0UTjwejrYlKsgli2sGZJYkB38/Ni8iS/ixxT+UNxzABeonv6pGLRBQ=="/>
+        </item>
+    </channel>
+</rss>
