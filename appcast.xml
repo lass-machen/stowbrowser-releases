@@ -4,6 +4,15 @@
         <title>stowbrowser</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sat, 19 Dec 2026 03:27:02 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lass-machen/stowbrowser-releases/releases/download/v0.1.0-alpha.11/stowbrowser-0.1.0-alpha.11-arm64.dmg" length="234003667" type="application/octet-stream" sparkle:edSignature="cpLxmvJhYuvxsKd5BMXMNeh8cRUKWbV8pYV955TGa5p7Z3R0oLt+0VLT+k3tKhztIvRbNIDXX3MJazzh1T1LCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 17:37:42 +0100</pubDate>
             <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
