@@ -3,6 +3,15 @@
     <channel>
         <title>stowbrowser</title>
         <item>
+            <title>0.1.0 Alpha 23</title>
+            <pubDate>Thu, 31 Dec 2026 16:34:15 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lass-machen/stowbrowser-releases/releases/download/v0.1.0-alpha.23/stowbrowser-0.1.0-alpha.23-arm64.dmg" length="195030855" type="application/octet-stream" sparkle:edSignature="V9FdAeIxqz8ceRq6w+jEClQNE2yIBC31O33ke3z9J9RmeexANUBgFepLQ2qe2bj455Z86EsRHK01yyBLkfcqCw=="/>
+        </item>
+        <item>
             <title>0.1.0 Alpha 22</title>
             <pubDate>Sun, 27 Dec 2026 09:21:59 +0100</pubDate>
             <sparkle:version>24</sparkle:version>
